@@ -1,0 +1,4 @@
+# hexo-admin configuration
+username: admin
+password_hash: $2a$10$wNyYPk7M9Zxj5kQ5vZ1YLe8bGc1zVXQJ7xR9yPzK1wV3xN5yJ7K5G
+secret: aP8sR2tU5vW7xY9zA1bC3dE4fG5hI6jK
