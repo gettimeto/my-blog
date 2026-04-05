@@ -1,4 +1,20 @@
-# hexo-admin configuration
+# Hexo Admin 配置
+## Docs: https://github.com/jaredly/hexo-admin
+
+# 登录用户名
 username: admin
+
+# 登录密码 (请使用以下命令生成新的密码哈希)
+# npx hexo-admin-password-hash
 password_hash: $2a$10$wNyYPk7M9Zxj5kQ5vZ1YLe8bGc1zVXQJ7xR9yPzK1wV3xN5yJ7K5G
+
+# 会话密钥 (可以随机生成)
 secret: aP8sR2tU5vW7xY9zA1bC3dE4fG5hI6jK
+
+# 可选：MySQL 数据库配置 (如需要)
+# database:
+#   host: localhost
+#   port: 3306
+#   user: root
+#   password: your_password
+#   name: hexo_blog

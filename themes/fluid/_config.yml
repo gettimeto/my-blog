@@ -1,0 +1,37 @@
+# Hexo Fluid 主题配置
+## Docs: https://hexo.fluid-dev.com/docs/en/
+
+# 博客基本信息
+title: 我的博客
+subtitle: 记录生活，分享技术
+description: 一个使用 Hexo 和 Fluid 主题搭建的个人博客
+author: Admin
+
+# 导航栏配置
+menu:
+  - { key: "home", link: "/", icon: "icon-home" }
+  - { key: "archive", link: "/archives/", icon: "icon-archive" }
+  - { key: "category", link: "/categories/", icon: "icon-category" }
+  - { key: "tag", link: "/tags/", icon: "icon-tags" }
+  - { key: "about", link: "/about/", icon: "icon-user" }
+
+# 首页配置
+index:
+  banner_img: /img/default.png
+  subtitle: "记录生活，分享技术"
+  post_default: /img/default.png
+
+# 页脚配置
+footer:
+  copyright:
+    enable: true
+    content: "© 2026 My Blog"
+
+# 评论配置 (可选)
+# comments:
+#   enable: false
+#   type: utterances
+
+# 统计配置 (可选)
+# statistics:
+#   enable: false
